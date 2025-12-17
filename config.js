@@ -1,0 +1,1 @@
+export const GEMINI_API = "AIzaSyAqH47YjM7L1KVv8ZXZ28yF_qTlbhoPkaU";
